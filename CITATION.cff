@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research article and this repository."
+title: "Vehicular Contact-Graph Link-Survival and Bounded Route-Search Experiments"
+version: 1.0.0
+date-released: 2026-11-29
+license: MIT
